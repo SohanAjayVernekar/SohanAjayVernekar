@@ -1,0 +1,37 @@
+name: Contribution snake
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "17 3 * * 1"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-contribution-snake
+  cancel-in-progress: false
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Draw the repository owner's contribution calendar
+        uses: Platane/snk/svg-only@d8f6715049803e982ee5ff501b6b9b7d5deeb09b # v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/snake.svg?color_snake=#087E87&color_dots=#E7EEF3,#C2E6E5,#85CFCB,#46A8AA,#126E79
+            dist/snake-dark.svg?palette=github-dark&color_snake=#61F1DF&color_dots=#172738,#16434E,#19626C,#268A8E,#36AFA9
+
+      - name: Publish the two images to the dedicated asset branch
+        uses: crazy-max/ghaction-github-pages@df5cc2bfa78282ded844b354faee141f06b41865 # v4
+        with:
+          target_branch: profile-snake
+          build_dir: dist
+          keep_history: true
+          allow_empty_commit: false
+          commit_message: Refresh contribution snake
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

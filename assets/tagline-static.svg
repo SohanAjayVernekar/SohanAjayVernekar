@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="470" height="50" viewBox="0 0 470 50" role="img" aria-labelledby="title">
+  <title id="title">Ask a question. Follow the citation.</title>
+  <style>
+    text { fill: #096d74 }
+    @media (prefers-color-scheme: dark) { text { fill: #57e0d4 } }
+  </style>
+  <text x="36" y="32" font-family="Consolas, 'Liberation Mono', monospace" font-size="19" font-weight="600" textLength="398" lengthAdjust="spacingAndGlyphs">Ask a question. Follow the citation.</text>
+</svg>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="470" height="50" viewBox="0 0 470 50" role="img" aria-labelledby="title">
+  <title id="title">Ask a question. Follow the citation.</title>
+  <defs>
+    <clipPath id="reveal"><rect class="mask" x="36" y="3" width="398" height="44"/></clipPath>
+    <style>
+      .ink { fill: #096d74 }
+      .caret { opacity: 0 }
+      @media (prefers-color-scheme: dark) { .ink { fill: #57e0d4 } }
+      @media (prefers-reduced-motion: no-preference) {
+        .mask { animation: type 2.1s steps(36, end) both }
+        .caret { animation: travel 2.1s steps(36, end) both, hide .35s 2.1s both }
+        @keyframes type { from { width: 0 } to { width: 398px } }
+        @keyframes travel { from { transform: translateX(0) } to { transform: translateX(398px) } }
+        @keyframes hide { from { opacity: 1 } to { opacity: 0 } }
+      }
+    </style>
+  </defs>
+  <text class="ink" x="36" y="32" clip-path="url(#reveal)" font-family="Consolas, 'Liberation Mono', monospace" font-size="19" font-weight="600" textLength="398" lengthAdjust="spacingAndGlyphs">Ask a question. Follow the citation.</text>
+  <rect class="ink caret" x="37" y="15" width="2" height="20"/>
+</svg>

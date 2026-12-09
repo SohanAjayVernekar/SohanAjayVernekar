@@ -1,1 +1,73 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 286" role="img" aria-labelledby="t"><title id="t">Sohan Ajay Vernekar</title><defs><linearGradient id="b"><stop stop-color="#102639"/><stop offset=".55" stop-color="#0d192c"/><stop offset="1" stop-color="#10343d"/></linearGradient><pattern id="g" width="51" height="51" patternUnits="userSpaceOnUse"><path d="M51 0H0V51" fill="none" stroke="#9adce3" opacity=".1"/></pattern></defs><rect width="1120" height="286" fill="url(#b)"/><rect width="1120" height="286" fill="url(#g)"/><g font-family="Segoe UI,Arial,sans-serif"><rect x="43" y="34" width="211" height="27" rx="14" fill="#0d343e" stroke="#22737b"/><text x="60" y="52" font-family="Consolas,monospace" font-size="13" font-weight="700" fill="#80f3e7">@SOHANAJAYVERNEKAR</text><text x="41" y="126" fill="#f5f9fd" font-size="57" font-weight="750">Sohan Ajay<tspan fill="#43dfd0"> Vernekar</tspan></text><text x="44" y="165" fill="#cbdce7" font-size="21">I build tools for searching research papers</text><text x="44" y="192" fill="#cbdce7" font-size="21">and cloud apps for managing support tickets.</text><g fill="#172c40" stroke="#385261"><rect x="44" y="218" width="159" height="31" rx="6"/><rect x="213" y="218" width="158" height="31" rx="6"/><rect x="381" y="218" width="143" height="31" rx="6"/></g><g fill="#daeaf3" font-size="14" font-weight="600" text-anchor="middle"><text x="123" y="239">Document retrieval</text><text x="292" y="239">Knowledge graphs</text><text x="452" y="239">Serverless apps</text></g><rect x="710" y="34" width="366" height="215" rx="13" fill="#101f30" stroke="#31505e"/><text x="759" y="71" font-family="Consolas,monospace" font-size="13" font-weight="700" fill="#7aede1">INSIDE NOTEBOOK LLM LITE</text><path d="M732 90H1054M748 120v83" stroke="#28666c"/><g fill="#12383f" stroke="#236a70"><rect x="733" y="106" width="30" height="25" rx="6"/><rect x="733" y="151" width="30" height="25" rx="6"/><rect x="733" y="196" width="30" height="25" rx="6"/></g><g font-family="Consolas,monospace" font-size="12" font-weight="700" fill="#66eee2" text-anchor="middle"><text x="748" y="123">01</text><text x="748" y="168">02</text><text x="748" y="213">03</text></g><g fill="#edf6fa" font-size="17" font-weight="500"><text x="777" y="125">Read PDFs with Docling</text><text x="777" y="170">Find passages with pgvector</text><text x="777" y="215">Stream answers with citations</text></g></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 286" width="1120" height="286" role="img" aria-labelledby="title desc">
+  <title id="title">Sohan Ajay Vernekar</title>
+  <desc id="desc">A navy and cyan profile banner. Sohan builds document retrieval tools, knowledge graphs, and serverless apps. Notebook LLM Lite reads PDFs, retrieves passages, and streams answers with citations.</desc>
+  <defs>
+    <linearGradient id="field" x2="1" y2=".15" gradientUnits="objectBoundingBox">
+      <stop stop-color="#102639"/><stop offset=".56" stop-color="#0d192c"/><stop offset="1" stop-color="#10343d"/>
+    </linearGradient>
+    <radialGradient id="glow" cx=".91" cy=".06" r=".65">
+      <stop stop-color="#21777e" stop-opacity=".32"/><stop offset="1" stop-color="#21777e" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="51" height="51" patternUnits="userSpaceOnUse">
+      <path d="M51 0H0V51" fill="none" stroke="#9adce3" stroke-opacity=".1"/>
+    </pattern>
+    <style>
+      text { font-family: 'Segoe UI', Arial, sans-serif }
+      .mono { font-family: Consolas, 'Liberation Mono', monospace }
+      .tag { font-size: 14px; font-weight: 600; fill: #daeaf3 }
+      .step { font-size: 17px; font-weight: 500; fill: #edf6fa }
+      .num { font-size: 12px; fill: #66eee2; font-weight: 700 }
+    </style>
+  </defs>
+  <rect width="1120" height="286" fill="url(#field)"/>
+  <rect width="1120" height="286" fill="url(#glow)"/>
+  <rect width="1120" height="286" fill="url(#grid)"/>
+  <g fill="none" stroke="#6ee1d9" opacity=".18">
+    <path d="M658 0v40l30 30v51l44 44h47M665 0v37l30 30v51l42 42h42M850 286v-21l38-38h47"/>
+    <circle cx="658" cy="43" r="3" fill="#0e2531"/><circle cx="851" cy="262" r="3" fill="#0e2531"/>
+  </g>
+  <g transform="translate(43 34)">
+    <rect width="211" height="27" rx="13.5" fill="#0d343e" stroke="#22737b"/>
+    <circle cx="15" cy="13.5" r="3.5" fill="#55e4d5"/>
+    <text x="28" y="18.3" class="mono" fill="#80f3e7" font-size="13" font-weight="700" letter-spacing=".5">@SOHANAJAYVERNEKAR</text>
+  </g>
+  <text x="41" y="126" fill="#f5f9fd" font-size="57" font-weight="750" letter-spacing="-2.2">Sohan Ajay<tspan fill="#43dfd0"> Vernekar</tspan></text>
+  <g fill="#cbdce7" font-size="21">
+    <text x="44" y="165">I build tools for searching research papers</text>
+    <text x="44" y="192">and cloud apps for managing support tickets.</text>
+  </g>
+  <g transform="translate(44 218)">
+    <g fill="#172c40" stroke="#385261">
+      <rect width="159" height="31" rx="6"/>
+      <rect x="169" width="158" height="31" rx="6"/>
+      <rect x="337" width="143" height="31" rx="6"/>
+    </g>
+    <g class="tag" text-anchor="middle">
+      <text x="79.5" y="20.7">Document retrieval</text>
+      <text x="248" y="20.7">Knowledge graphs</text>
+      <text x="408.5" y="20.7">Serverless apps</text>
+    </g>
+  </g>
+  <g transform="translate(710 34)">
+    <rect width="366" height="215" rx="13" fill="#101f30" stroke="#31505e"/>
+    <g transform="translate(22 21)" fill="none" stroke="#6be9dc" stroke-width="1.65" stroke-linejoin="round">
+      <path d="M1 1h10l4 4v13H1zM11 1v5h4M5 10h6M5 13h5"/>
+    </g>
+    <text x="49" y="36.4" class="mono" font-size="13" font-weight="700" letter-spacing="1.35" fill="#7aede1">INSIDE NOTEBOOK LLM LITE</text>
+    <path d="M22 56H344" stroke="#29404f"/>
+    <path d="M38 87v83" stroke="#28666c" stroke-width="1.5"/>
+    <g fill="#12383f" stroke="#236a70">
+      <rect x="23" y="73" width="30" height="25" rx="6"/>
+      <rect x="23" y="118" width="30" height="25" rx="6"/>
+      <rect x="23" y="163" width="30" height="25" rx="6"/>
+    </g>
+    <g class="mono num" text-anchor="middle">
+      <text x="38" y="90">01</text><text x="38" y="135">02</text><text x="38" y="180">03</text>
+    </g>
+    <g class="step">
+      <text x="67" y="92">Read PDFs with Docling</text>
+      <text x="67" y="137">Find passages with pgvector</text>
+      <text x="67" y="182">Stream answers with citations</text>
+    </g>
+  </g>
+</svg>
