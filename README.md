@@ -16,6 +16,8 @@
   <a href="https://github.com/SohanAjayVernekar?tab=repositories"><img src="./assets/repositories.svg" height="27" alt="Browse all GitHub repositories"></a>
 </p>
 
+<p align="center"><a href="https://sohanajayvernekar.github.io/SohanAjayVernekar/"><strong>Explore my AI/ML portfolio</strong></a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/sohan-vernekar">LinkedIn</a></p>
+
 <!-- Optional contact links. Replace the placeholders for links you want to share, then move those links outside this comment.
 [LinkedIn](YOUR_LINKEDIN_URL) · [Email](mailto:YOUR_PUBLIC_EMAIL) · [Résumé](YOUR_RESUME_URL)
 -->
